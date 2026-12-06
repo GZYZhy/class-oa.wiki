@@ -22,15 +22,8 @@ GET /api/health
 {
   "status": "ok",
   "app": "班级信息管理系统",
-  "version": "3.8.1"
+  "version": "4.0.0"
 }
 ```
 
 [通用认证与错误处理](api)
-
----
-
-
----
-
-[返回帮助目录](Home)

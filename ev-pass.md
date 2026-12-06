@@ -16,7 +16,7 @@
 3. 阅读承诺内容并勾选本人确认；勾选签字时没有签字图的，先在手写板完成本人签名。
 4. 提交后进入「我的申请」，查看受理、补正和最终结果。
 
-![通行证补办表单与行驶证材料](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/ev-pass.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/ev-pass.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/ev-pass.webp" alt="通行证补办表单与行驶证材料" width="520"></a><br><sub>通行证补办表单与行驶证材料 · 点击查看大图</sub></p>
 
 ## 办理与成品
 
@@ -34,8 +34,3 @@
 - 签字选择中没有某人：核对账号角色与是否保存签字图。
 - 只下载了一份文件：申请表与承诺书是两个入口，需要分别保存。
 - 补正后重新提交：未重选的材料是否沿用，以当前表单提示为准。
-
-
----
-
-[返回帮助目录](Home)

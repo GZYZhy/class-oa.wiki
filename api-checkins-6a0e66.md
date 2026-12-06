@@ -763,10 +763,3 @@ POST /api/checkins/public/{code}/sign
 | `on_leave` | boolean | 否 | 默认：`false` |
 
 [通用认证与错误处理](api)
-
----
-
-
----
-
-[返回帮助目录](Home)

@@ -1,16 +1,13 @@
 # 关于班级
 
+入口：系统管理 → 关于班级，仅管理员维护。
 
+## 编辑介绍与成员展示
 
-「关于班级」用于维护前台同名页面的介绍内容与成员展示；修改后可从侧栏打开前台页面核对。
-「日程批次」用于查看全站分配 / 导入批次并撤销，包含其他账号创建的批次；
-个人日程页的「批次」只列出自己创建的记录。撤销前请核对发起人、范围与日程数量。
+按表单维护前台班级介绍和成员展示内容，修改前核对姓名、职务与公开范围。这里只管理关于班级内容，不管理日程批次。
 
-## 界面对照
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-about.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-about.webp" alt="关于班级内容的后台编辑" width="520"></a><br><sub>关于班级内容的后台编辑 · 点击查看大图</sub></p>
 
-![关于班级](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-about.webp)
+## 保存后核对前台
 
-
----
-
-[返回帮助目录](Home)
+保存后从侧栏打开 [关于班级](about)，确认文本与成员展示符合预期。站点顶栏名称、校徽和页脚来自部署品牌配置，不由此表单替换。

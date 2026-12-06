@@ -17,7 +17,7 @@
 - 证明材料：图片或 PDF，单个不超过 50MB。可选，但建议提交时上传；缺少时可由管理员后补。图片按扫描件处理后，应预览确认文字和边缘完整。
 - 本人签字：勾选确认时，未保存签字图会弹出手写板。签名完成才继续；未完成则取消勾选，重新核对。
 
-![请假表单与材料上传](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave.webp" alt="请假表单与材料上传" width="520"></a><br><sub>请假表单与材料上传 · 点击查看大图</sub></p>
 
 ## 提交后怎样处理
 
@@ -25,7 +25,7 @@
 
 由班委代理提交的记录会显示代提人。代理批使用同一时间、事由和证明，管理员整批受理、通过或驳回，不能当成独立单人申请拆开审批。整批通过时所选意见与签字对所有成员生效。
 
-![我的请假记录与审批进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-records.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-records.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-records.webp" alt="我的请假记录与审批进度" width="520"></a><br><sub>我的请假记录与审批进度 · 点击查看大图</sub></p>
 
 ## 审批端核对
 
@@ -40,8 +40,3 @@
 - 代理记录无法单独审批：回到所属批次整批处理。
 - 成品缺签字：由管理员核对签字人是否已上传签字图，再补签字。
 - 请假已通过但考勤不符：核对那场考勤时刻是否处于批准区间，联系本场发起人或管理员复核。
-
-
----
-
-[返回帮助目录](Home)

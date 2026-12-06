@@ -17,7 +17,7 @@
 
 反馈状态为未读、已读、已回复，不使用请假的通过、驳回、补正流程。已读表示办理人查看过；已回复表示已保存回复，不代表所有线下工作已经完成。需补充说明时按实际情况另行提交反馈，并在正文交代前一条事项。
 
-![提交意见反馈与附件](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/feedback.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/feedback-submit.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/feedback-submit.webp" alt="提交意见反馈与附件" width="520"></a><br><sub>提交意见反馈与附件 · 点击查看大图</sub></p>
 
 ## 班委处理
 
@@ -28,8 +28,3 @@
 - 找不到回复：从「我的反馈」点查看，或从消息进入该件。
 - 消息没有推送：站内消息与外部推送分开，先查看「我的消息」，再检查通知渠道。
 - 附件打不开：核对文件格式、上传是否完成和当前登录状态，必要时联系办理人。
-
-
----
-
-[返回帮助目录](Home)

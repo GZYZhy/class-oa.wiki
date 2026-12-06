@@ -3,7 +3,7 @@
 从一台空服务器到可用的班级站点，以及上线之后的升级、备份、排错与安全事项。
 日常操作说明见 [使用手册](https://github.com/GZYZhy/class-oa/wiki)。
 
-![架构](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/architecture.svg)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/architecture.svg"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/architecture.svg" alt="架构" width="520"></a><br><sub>架构 · 点击查看大图</sub></p>
 
 ## 1. 运行要求
 
@@ -187,7 +187,7 @@ server {
 上表中以下项也可通过后台修改：`PUBLIC_BASE_URL`、`BARK_SERVER`、`VAPID_SUBJECT`、
 `SMTP_*`、`CAPTCHA_MODE`、`TURNSTILE_*`、`LOGIN_BAN_*` 以及电动车办件文档的三项，都可以在
 「系统管理 → 运维」里直接改，保存即生效。后台保存过的项以数据库为准，这里只作为初始值；
-使用后台对应的「清除」操作可移除覆盖值、回落到环境变量；普通文本保存空值不等于清除覆盖。机密与安全边界（通开密码、密钥、可信代理网段、
+普通文本留空保存或使用「清除」操作可移除后台覆盖值，回落到环境变量；密文项原样提交打码占位值表示不修改，以页面的清除入口为准。机密与安全边界（通开密码、密钥、可信代理网段、
 `DATABASE_URL`、`SITE_*` 品牌）仍然只能配在这里。
 
 品牌变量改完后必须**重建前端容器**才生效：
@@ -202,7 +202,7 @@ PWA 图标先用 `python3 scripts/make_pwa_icons.py <新校徽.png> data/fronten
 
 ## 6. 升级与回滚
 
-![发布流程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/deploy-flow.svg)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/deploy-flow.svg"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/deploy-flow.svg" alt="发布流程" width="520"></a><br><sub>发布流程 · 点击查看大图</sub></p>
 
 推送 `vX.Y.Z` 标签后，GitHub Actions 构建并推送镜像；标签构建不等待全量测试，发布前应先核对主分支测试结果
 （同时带 `latest`、日期、提交和同名的语义版本标签）。主分支普通提交运行四分片后端回归与前端检查，不出镜像，
@@ -418,7 +418,18 @@ for i in 1 2 3 4 5; do docker compose pull && break; sleep 5; done
 4. 发版前核对 CI；推送版本标签生成镜像后，在服务器拉取并重建。核对 `/api/health` 版本、匿名帮助、登录、对应 Tab 的帮助跳转与一项真实授权业务流程。
 5. 站点缓存或 Service Worker 造成页面版本不一致时，先刷新；核对 `/site-config.js` 与 HTML 的缓存策略，必要时更新应用缓存。自定义 nginx 模板也要合并新的路径与缓存规则。
 
+## 17. 页脚统计配置与备份
 
----
+全站页脚在版权行下显示可选的运行时长与近 31 天访问次数，主站、帮助站和分享页复用同一组件，独立开关在「系统管理 → 运维 → 页脚统计」。
 
-[返回帮助目录](Home)
+```dotenv
+FOOTER_UPTIME_ENABLED=true
+SITE_STARTED_AT=2026-09-01 08:00:00
+FOOTER_VISITS_ENABLED=true
+```
+
+启用日期应替换为本站实际启用的北京时间整点，不能填未来日期；未填时不显示运行时长。环境变量变化需重建后端容器；后台覆盖优先于环境变量，后台保存不需重启。
+
+访问量是近 31 天按小时保留的页面打开与业务接口请求次数，非独立访客数；前端静态文件请求不在计数范围。显示文字为「本月访问」，悬停说明具体统计口径。数据不逐次写数据库，内存累计后每分钟原子保存至 `data/backend/site-visits.json`（容器内 `data/site-visits.json`），正常退出时再保存；备份时保留该文件。异常断电可能损失最后一分钟的数据。
+
+当前 Docker 启动命令为单进程，与该文件计数实现配套；不要直接增加多个 worker 或让多个后端实例共用统计文件。多班级实例应各自使用独立数据目录。统计读取失败时前端保留业务页面，不展示伪造的访问数字。

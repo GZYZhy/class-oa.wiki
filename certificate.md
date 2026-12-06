@@ -16,7 +16,7 @@
 3. 上传依据或范本：最多 5 个，单个不超过 50MB，支持 PDF、图片、Word、压缩包。材料选填，管理员也可后补。
 4. 图片处理完成后预览文字、印章与边缘，确保材料清晰完整，再提交。
 
-![填写证明正文与上传依据](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate.webp" alt="填写证明正文与上传依据" width="520"></a><br><sub>填写证明正文与上传依据 · 点击查看大图</sub></p>
 
 ## 审批与制作是两个步骤
 
@@ -28,9 +28,9 @@
 
 进入「我的申请」点「查看证明」。单份直接打开，支持预览的在弹窗中查看；多份可逐份选择或打包下载。预览与下载分别记录，打包文件中的 PDF 同样按下发规则处理。
 
-![我的证明申请与办理状态](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-records.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-records.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-records.webp" alt="我的证明申请与办理状态" width="520"></a><br><sub>我的证明申请与办理状态 · 点击查看大图</sub></p>
 
-![查看管理员上传的证明成品](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-preview.webp)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-preview.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-preview.webp" alt="查看管理员上传的证明成品" width="520"></a><br><sub>查看管理员上传的证明成品 · 点击查看大图</sub></p>
 
 ## 隐私与管理权限
 
@@ -42,8 +42,3 @@
 - 需要多份证明：同一申请可上传多份成品，不必重复交相同内容。
 - 查看失败：先核对登录状态与该件是否已撤销，再联系管理员确认文件是否存在。
 - 需要学院或学校盖章：按校方流程办理，本系统的开具流程不能代替校方认证。
-
-
----
-
-[返回帮助目录](Home)

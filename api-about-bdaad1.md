@@ -32,10 +32,3 @@ GET /api/about
 | `roster_enabled` | boolean | 否 | 默认：`true` |
 
 [通用认证与错误处理](api)
-
----
-
-
----
-
-[返回帮助目录](Home)

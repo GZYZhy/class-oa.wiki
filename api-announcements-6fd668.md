@@ -138,10 +138,3 @@ DELETE /api/announcements/{announcement_id}
 此响应未声明字段模型，请结合接口说明与实际响应使用；不能据此认定为空响应。
 
 [通用认证与错误处理](api)
-
----
-
-
----
-
-[返回帮助目录](Home)

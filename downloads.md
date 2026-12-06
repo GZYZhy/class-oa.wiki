@@ -1,25 +1,19 @@
 # 资料下载与分享
 
+入口：我的 → 资料下载。这里是校徽、常用表格等资料，不是需要区分全体或班委可见的「文件公开」。
 
+## 分类查找与下载
 
-- **文件公开**：公告类 PDF。需登录，普通学生只能在线查看「全体公开」的文件，不能通过系统下载；
-  班委可以发布、下载与删除，并设置全体公开或仅班委可见。文件被删除时，它的查看与下载记录一并清理。
-  列表显示文号，不再单列发布人。搜索框只有一个，输标题或文号里的任意一段
-  （比如「2026］12」）都能命中，还能和发布时间区间一起用。
-- **资料下载**：校徽、打印名单、常用表格等公共文件，由管理员在
-  「系统管理 → 资料下载管理」里维护，可上传、改名、调序、删除。分类之间的
-  先后也能调，调整后前台分类顺序跟着变。
-  每份资料旁有「分享」：选 1 天 / 7 天 / 30 天或永久，生成一条
-  `/share/resource/...` 外链，拿到链接的人不用登录就能下载。有效期到了自动失效，
-  管理员也可以随时吊销；经链接的下载次数会单独统计。
+按分类找到资料，核对名称后下载。分类和文件顺序由管理员在 [资料下载管理](admin-resources) 维护；服务器目录里有文件但没有登记，不会自动出现在列表。
 
-## 界面对照
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/downloads.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/downloads.webp" alt="分类资料列表与下载入口" width="520"></a><br><sub>分类资料列表与下载入口 · 点击查看大图</sub></p>
 
-![资料下载与分享](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/downloads.webp)
+## 创建资料分享
 
-![资料下载与分享](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/resource-share.webp)
+点资料旁「分享」，选择 1 天、7 天、30 天或永久，生成 `/share/resource/...` 链接。拿到有效链接的人无需登录即可下载，分享前确认文件适合公开。
 
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/resource-share.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/resource-share.webp" alt="设置资料分享有效期与复制链接" width="520"></a><br><sub>设置资料分享有效期与复制链接 · 点击查看大图</sub></p>
 
----
+## 过期与吊销
 
-[返回帮助目录](Home)
+到期后自动失效，管理员也可随时吊销。经外链下载次数单独统计；吊销只能阻止后续下载，不能收回已保存的文件。需要受控阅读的 PDF 使用 [文件公开](announcements)。

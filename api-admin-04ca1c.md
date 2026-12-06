@@ -1569,10 +1569,3 @@ GET /api/admin/update-check
 | `error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
-
----
-
-
----
-
-[返回帮助目录](Home)
