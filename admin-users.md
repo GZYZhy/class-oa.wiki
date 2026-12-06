@@ -15,7 +15,7 @@
 
 ## 界面对照
 
-![账号管理](media/admin-accounts.webp)
+![账号管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-accounts.webp)
 
 
 ---

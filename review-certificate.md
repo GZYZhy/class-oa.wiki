@@ -79,7 +79,7 @@
 
 ## 界面对照
 
-![证明开具办理](media/review-certificate-detail.webp)
+![证明开具办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/review-certificate-detail.webp)
 
 
 ---

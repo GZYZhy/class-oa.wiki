@@ -26,7 +26,7 @@
 
 ## 界面对照
 
-![数据体检](media/admin-health.webp)
+![数据体检](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-health.webp)
 
 
 ---

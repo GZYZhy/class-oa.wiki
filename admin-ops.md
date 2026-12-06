@@ -38,7 +38,7 @@ docker compose pull && docker compose up -d
 
 ## 界面对照
 
-![运维](media/admin-ops.webp)
+![运维](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-ops.webp)
 
 
 ---

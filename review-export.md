@@ -50,7 +50,7 @@
 
 ## 界面对照
 
-![导出申请办理](media/review-export.webp)
+![导出申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/review-export.webp)
 
 
 ---

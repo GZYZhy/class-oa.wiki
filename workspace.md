@@ -34,7 +34,7 @@
 
 ## 界面对照
 
-![我申请的办件](media/my-workspace.webp)
+![我申请的办件](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/my-workspace.webp)
 
 
 ---

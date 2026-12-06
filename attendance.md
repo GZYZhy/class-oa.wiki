@@ -73,15 +73,15 @@
 
 ## 界面对照
 
-![点名、签到与考勤](media/attendance.webp)
+![点名、签到与考勤](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/attendance.webp)
 
-![点名、签到与考勤](media/rollcall.webp)
+![点名、签到与考勤](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/rollcall.webp)
 
-![点名、签到与考勤](media/checkin-create.webp)
+![点名、签到与考勤](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/checkin-create.webp)
 
-![点名、签到与考勤](media/checkin-detail.webp)
+![点名、签到与考勤](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/checkin-detail.webp)
 
-![点名、签到与考勤](media/checkin-answer.webp)
+![点名、签到与考勤](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/checkin-answer.webp)
 
 
 ---

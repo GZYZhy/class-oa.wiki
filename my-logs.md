@@ -43,7 +43,7 @@
 
 ## 界面对照
 
-![我的日志](media/my-logs.webp)
+![我的日志](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/my-logs.webp)
 
 
 ---

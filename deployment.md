@@ -3,7 +3,7 @@
 从一台空服务器到可用的班级站点，以及上线之后的升级、备份、排错与安全事项。
 日常操作说明见 [使用手册](https://github.com/GZYZhy/class-oa/blob/main/guide.md)。
 
-![架构](media/architecture.svg)
+![架构](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/architecture.svg)
 
 ## 1. 运行要求
 
@@ -201,7 +201,7 @@ PWA 图标先用 `python3 scripts/make_pwa_icons.py <新校徽.png> data/fronten
 
 ## 6. 升级与回滚
 
-![发布流程](media/deploy-flow.svg)
+![发布流程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/deploy-flow.svg)
 
 推送 `vX.Y.Z` 标签后，GitHub Actions 先跑前后端全量测试，全部通过才构建并推送镜像
 （同时带 `latest`、日期、提交和同名的语义版本标签）。普通提交只跑测试，不出镜像，

@@ -30,7 +30,7 @@
 
 ## 界面对照
 
-![我审批的办件](media/my-workspace.webp)
+![我审批的办件](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/my-workspace.webp)
 
 
 ---

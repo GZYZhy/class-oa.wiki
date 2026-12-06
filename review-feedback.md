@@ -60,7 +60,7 @@
 
 ## 界面对照
 
-![意见反馈办理](media/review-feedback.webp)
+![意见反馈办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/review-feedback.webp)
 
 
 ---

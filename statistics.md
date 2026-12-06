@@ -12,7 +12,7 @@
 
 ## 界面对照
 
-![分类统计](media/statistics.webp)
+![分类统计](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/statistics.webp)
 
 
 ---

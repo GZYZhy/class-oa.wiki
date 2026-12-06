@@ -18,17 +18,17 @@
 
 ## 界面对照
 
-![学生信息](media/roster.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/roster.webp)
 
-![学生信息](media/student-detail.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/student-detail.webp)
 
-![学生信息](media/student-import.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/student-import.webp)
 
-![学生信息](media/photo-import.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/photo-import.webp)
 
-![学生信息](media/student-export.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/student-export.webp)
 
-![学生信息](media/batch-sign.webp)
+![学生信息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/batch-sign.webp)
 
 
 ---

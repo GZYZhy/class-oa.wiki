@@ -13,7 +13,7 @@
 
 ## 界面对照
 
-![我的成绩](media/my-grades.webp)
+![我的成绩](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/my-grades.webp)
 
 
 ---

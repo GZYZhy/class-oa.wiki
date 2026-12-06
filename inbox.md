@@ -48,7 +48,7 @@
 
 ## 界面对照
 
-![我的消息](media/inbox.webp)
+![我的消息](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/inbox.webp)
 
 
 ---

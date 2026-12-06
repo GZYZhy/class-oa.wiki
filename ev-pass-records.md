@@ -65,7 +65,7 @@
 
 ## 界面对照
 
-![电动车通行证补办：记录与办理进度](media/ev-pass.webp)
+![电动车通行证补办：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/ev-pass.webp)
 
 
 ---

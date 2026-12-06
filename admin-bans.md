@@ -10,7 +10,7 @@
 
 ## 界面对照
 
-![IP 封禁](media/admin-bans.webp)
+![IP 封禁](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-bans.webp)
 
 
 ---

@@ -40,13 +40,13 @@
 
 ## 界面对照
 
-![材料收集](media/collect-list.webp)
+![材料收集](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/collect-list.webp)
 
-![材料收集](media/collect-create.webp)
+![材料收集](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/collect-create.webp)
 
-![材料收集](media/collect-answer.webp)
+![材料收集](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/collect-answer.webp)
 
-![材料收集](media/collect-results.webp)
+![材料收集](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/collect-results.webp)
 
 
 ---

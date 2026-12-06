@@ -12,7 +12,7 @@
 
 ## 界面对照
 
-![首页与天气](media/home-dashboard.webp)
+![首页与天气](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/home-dashboard.webp)
 
 
 ---

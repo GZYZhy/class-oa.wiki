@@ -55,7 +55,7 @@
 
 ## 界面对照
 
-![申请修改资料](media/my-info-apply.webp)
+![申请修改资料](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/my-info-apply.webp)
 
 
 ---

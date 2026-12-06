@@ -14,7 +14,7 @@
 
 ## 界面对照
 
-![天气](media/admin-weather.webp)
+![天气](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-weather.webp)
 
 
 ---

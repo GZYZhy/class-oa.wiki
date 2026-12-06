@@ -6,7 +6,7 @@
 
 ## 界面对照
 
-![生日关怀](media/admin-birthday.webp)
+![生日关怀](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-birthday.webp)
 
 
 ---

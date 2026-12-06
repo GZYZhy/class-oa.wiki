@@ -7,7 +7,7 @@
 
 ## 界面对照
 
-![办事中心导览](media/service-center.webp)
+![办事中心导览](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/service-center.webp)
 
 
 ---

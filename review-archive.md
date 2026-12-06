@@ -66,7 +66,7 @@
 
 ## 界面对照
 
-![档案查看申请办理](media/review-archive.webp)
+![档案查看申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/review-archive.webp)
 
 
 ---

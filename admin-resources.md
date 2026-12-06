@@ -12,7 +12,7 @@
 
 ## 界面对照
 
-![资料下载管理](media/admin-resources.webp)
+![资料下载管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-resources.webp)
 
 
 ---

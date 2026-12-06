@@ -84,9 +84,9 @@
 
 ## 界面对照
 
-![请假申请：记录与办理进度](media/leave.webp)
+![请假申请：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave.webp)
 
-![请假申请：记录与办理进度](media/leave-records.webp)
+![请假申请：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-records.webp)
 
 
 ---

@@ -23,7 +23,7 @@
 
 ## 界面对照
 
-![我的档案](media/profile.webp)
+![我的档案](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/profile.webp)
 
 
 ---

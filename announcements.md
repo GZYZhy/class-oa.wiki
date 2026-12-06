@@ -15,9 +15,9 @@
 
 ## 界面对照
 
-![文件公开](media/announcements.webp)
+![文件公开](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/announcements.webp)
 
-![文件公开](media/announcements-preview.webp)
+![文件公开](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/announcements-preview.webp)
 
 
 ---

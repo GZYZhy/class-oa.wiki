@@ -19,7 +19,7 @@
 
 ## 界面对照
 
-![文件访问日志](media/admin-file-access.webp)
+![文件访问日志](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-file-access.webp)
 
 
 ---

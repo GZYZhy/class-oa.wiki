@@ -13,13 +13,13 @@
 
 ## 界面对照
 
-![成绩管理](media/grades.webp)
+![成绩管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/grades.webp)
 
-![成绩管理](media/grade-import.webp)
+![成绩管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/grade-import.webp)
 
-![成绩管理](media/grade-detail.webp)
+![成绩管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/grade-detail.webp)
 
-![成绩管理](media/grade-statistics.webp)
+![成绩管理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/grade-statistics.webp)
 
 
 ---

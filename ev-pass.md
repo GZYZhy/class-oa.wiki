@@ -40,7 +40,7 @@
 
 ## 界面对照
 
-![电动车通行证补办：提交与材料](media/ev-pass.webp)
+![电动车通行证补办：提交与材料](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/ev-pass.webp)
 
 
 ---

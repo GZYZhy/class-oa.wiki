@@ -27,17 +27,17 @@
 
 ## 界面对照
 
-![我的日程](media/schedule.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule.webp)
 
-![我的日程](media/schedule-create.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-create.webp)
 
-![我的日程](media/schedule-detail.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-detail.webp)
 
-![我的日程](media/schedule-report.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-report.webp)
 
-![我的日程](media/schedule-import.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-import.webp)
 
-![我的日程](media/schedule-subscribe.webp)
+![我的日程](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-subscribe.webp)
 
 
 ---

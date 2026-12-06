@@ -76,11 +76,11 @@
 
 ## 界面对照
 
-![证明开具：记录与办理进度](media/certificate.webp)
+![证明开具：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate.webp)
 
-![证明开具：记录与办理进度](media/certificate-records.webp)
+![证明开具：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-records.webp)
 
-![证明开具：记录与办理进度](media/certificate-preview.webp)
+![证明开具：记录与办理进度](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/certificate-preview.webp)
 
 
 ---

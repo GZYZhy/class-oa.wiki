@@ -76,7 +76,7 @@
 
 ## 界面对照
 
-![通知设置与天气提醒](media/notify-settings.webp)
+![通知设置与天气提醒](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notify-settings.webp)
 
 
 ---

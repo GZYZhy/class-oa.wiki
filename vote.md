@@ -87,17 +87,17 @@
 
 ## 界面对照
 
-![投票表决](media/vote-list.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-list.webp)
 
-![投票表决](media/vote-create.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-create.webp)
 
-![投票表决](media/vote-answer.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-answer.webp)
 
-![投票表决](media/vote-ballot.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-ballot.webp)
 
-![投票表决](media/vote-result.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-result.webp)
 
-![投票表决](media/vote-report.webp)
+![投票表决](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/vote-report.webp)
 
 
 ---

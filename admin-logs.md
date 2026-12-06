@@ -7,7 +7,7 @@
 
 ## 界面对照
 
-![操作日志](media/admin-logs.webp)
+![操作日志](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-logs.webp)
 
 
 ---

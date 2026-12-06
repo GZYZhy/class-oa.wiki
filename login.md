@@ -72,11 +72,11 @@
 
 ## 界面对照
 
-![登录与账号](media/login.webp)
+![登录与账号](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/login.webp)
 
-![登录与账号](media/login-twofa.webp)
+![登录与账号](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/login-twofa.webp)
 
-![登录与账号](media/two-factor.webp)
+![登录与账号](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/two-factor.webp)
 
 
 ---

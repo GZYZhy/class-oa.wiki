@@ -87,13 +87,13 @@
 
 ## 界面对照
 
-![账号安全](media/account-security.webp)
+![账号安全](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/account-security.webp)
 
-![账号安全](media/access-token.webp)
+![账号安全](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/access-token.webp)
 
-![账号安全](media/passkey.webp)
+![账号安全](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/passkey.webp)
 
-![账号安全](media/two-factor.webp)
+![账号安全](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/two-factor.webp)
 
 
 ---

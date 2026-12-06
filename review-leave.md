@@ -87,13 +87,13 @@
 
 ## 界面对照
 
-![请假申请办理](media/review-leave.webp)
+![请假申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/review-leave.webp)
 
-![请假申请办理](media/leave-proxy.webp)
+![请假申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-proxy.webp)
 
-![请假申请办理](media/leave-approve.webp)
+![请假申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-approve.webp)
 
-![请假申请办理](media/leave-members.webp)
+![请假申请办理](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/leave-members.webp)
 
 
 ---

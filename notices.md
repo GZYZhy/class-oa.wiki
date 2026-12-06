@@ -34,9 +34,9 @@
 
 ## 界面对照
 
-![通知公告](media/notices.webp)
+![通知公告](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notices.webp)
 
-![通知公告](media/notice-publish.webp)
+![通知公告](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notice-publish.webp)
 
 
 ---
