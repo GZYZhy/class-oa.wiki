@@ -1,20 +1,21 @@
 # 首页与天气
 
-
+## 首页概览与我的事务
 
 首页先显示问候横幅和日期，配置「一言」后会在问候语下显示句子。登录后的「我的事务」
 包含消息入口、办件 / 审核入口、近期需要参与的投票收集或补正事项，以及今日日程；
 这里只汇总近期事项，完整记录仍在各模块中查看。
 
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/home-dashboard.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/home-dashboard.webp" alt="首页概览与我的事务 · 操作示例" width="520"></a><br><sub>首页概览与我的事务 · 操作示例 · 点击查看大图</sub></p>
+
+## 天气、通知与生日提示
+
 下方显示最新通知、性别分布和天气卡。天气卡可显示地点、当前温度、天气现象、今日
 最高最低温与逐小时预报；未配置、配置错误或获取失败时会在卡片里说明。管理员可配置
 天气广播横幅，在命中条件时显示提醒。生日条幅仅在当天有人过生日时出现，游客只看到人数。
 
-## 界面对照
+## 手机首页
 
-![首页与天气](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/home-dashboard.webp)
+窄屏下内容按顺序排列，顶栏帮助按钮仍可用；展开菜单可进入其他功能。
 
-
----
-
-[返回帮助目录](Home)
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/mobile-home.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/mobile-home.webp" alt="手机首页与菜单入口" width="520"></a><br><sub>手机首页与菜单入口 · 点击查看大图</sub></p>
