@@ -9,9 +9,7 @@
 （Feedly、Inoreader、Reeder 等）订阅新通知。链接里的令牌与「我的日程」
 共用同一个，在日程页重置会让两侧一起失效。
 
-<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notices.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notices.webp" alt="阅读 · 操作示例" width="520"></a><br><sub>阅读 · 操作示例 · 点击查看大图</sub></p>
-
-<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notice-detail.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notice-detail.webp" alt="阅读 · 通知详情" width="520"></a><br><sub>阅读 · 通知详情 · 点击查看大图</sub></p>
+<p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notices.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/notices.webp" alt="通知列表与展开后的正文" width="520"></a><br><sub>通知列表与展开后的正文 · 点击查看大图</sub></p>
 
 ## 发布与编辑（班委）
 
