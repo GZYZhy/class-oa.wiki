@@ -1,0 +1,14 @@
+# 生日关怀
+
+
+
+有人过生日时首页显示祝福条幅，可给寿星推送祝福语、把当天生日汇总通知给指定账号。
+
+## 界面对照
+
+![生日关怀](https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/admin-birthday.webp)
+
+
+---
+
+[返回帮助目录](Home)
