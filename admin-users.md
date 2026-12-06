@@ -15,7 +15,7 @@
 
 ## 界面对照
 
-![账号管理 · admin-accounts](media/admin-accounts.webp)
+![账号管理](media/admin-accounts.webp)
 
 
 ---

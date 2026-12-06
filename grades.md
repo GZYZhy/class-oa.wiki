@@ -13,13 +13,13 @@
 
 ## 界面对照
 
-![成绩管理 · grades](media/grades.webp)
+![成绩管理](media/grades.webp)
 
-![成绩管理 · grade-import](media/grade-import.webp)
+![成绩管理](media/grade-import.webp)
 
-![成绩管理 · grade-detail](media/grade-detail.webp)
+![成绩管理](media/grade-detail.webp)
 
-![成绩管理 · grade-statistics](media/grade-statistics.webp)
+![成绩管理](media/grade-statistics.webp)
 
 
 ---

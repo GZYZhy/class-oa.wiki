@@ -87,13 +87,13 @@
 
 ## 界面对照
 
-![账号安全 · account-security](media/account-security.webp)
+![账号安全](media/account-security.webp)
 
-![账号安全 · access-token](media/access-token.webp)
+![账号安全](media/access-token.webp)
 
-![账号安全 · passkey](media/passkey.webp)
+![账号安全](media/passkey.webp)
 
-![账号安全 · two-factor](media/two-factor.webp)
+![账号安全](media/two-factor.webp)
 
 
 ---

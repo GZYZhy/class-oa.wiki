@@ -15,9 +15,9 @@
 
 ## 界面对照
 
-![资料下载与分享 · downloads](media/downloads.webp)
+![资料下载与分享](media/downloads.webp)
 
-![资料下载与分享 · resource-share](media/resource-share.webp)
+![资料下载与分享](media/resource-share.webp)
 
 
 ---

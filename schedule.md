@@ -27,17 +27,17 @@
 
 ## 界面对照
 
-![我的日程 · schedule](media/schedule.webp)
+![我的日程](media/schedule.webp)
 
-![我的日程 · schedule-create](media/schedule-create.webp)
+![我的日程](media/schedule-create.webp)
 
-![我的日程 · schedule-detail](media/schedule-detail.webp)
+![我的日程](media/schedule-detail.webp)
 
-![我的日程 · schedule-report](media/schedule-report.webp)
+![我的日程](media/schedule-report.webp)
 
-![我的日程 · schedule-import](media/schedule-import.webp)
+![我的日程](media/schedule-import.webp)
 
-![我的日程 · schedule-subscribe](media/schedule-subscribe.webp)
+![我的日程](media/schedule-subscribe.webp)
 
 
 ---

@@ -26,7 +26,7 @@
 
 ## 界面对照
 
-![数据体检 · admin-health](media/admin-health.webp)
+![数据体检](media/admin-health.webp)
 
 
 ---

@@ -36,7 +36,7 @@
 
 ## 界面对照
 
-![意见反馈：提交与材料 · feedback](media/feedback.webp)
+![意见反馈：提交与材料](media/feedback.webp)
 
 
 ---

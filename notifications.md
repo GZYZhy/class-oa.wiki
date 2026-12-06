@@ -76,7 +76,7 @@
 
 ## 界面对照
 
-![通知设置与天气提醒 · notify-settings](media/notify-settings.webp)
+![通知设置与天气提醒](media/notify-settings.webp)
 
 
 ---

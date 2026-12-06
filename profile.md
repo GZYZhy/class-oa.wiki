@@ -23,7 +23,7 @@
 
 ## 界面对照
 
-![我的档案 · profile](media/profile.webp)
+![我的档案](media/profile.webp)
 
 
 ---

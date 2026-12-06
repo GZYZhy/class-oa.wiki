@@ -72,11 +72,11 @@
 
 ## 界面对照
 
-![登录与账号 · login](media/login.webp)
+![登录与账号](media/login.webp)
 
-![登录与账号 · login-twofa](media/login-twofa.webp)
+![登录与账号](media/login-twofa.webp)
 
-![登录与账号 · two-factor](media/two-factor.webp)
+![登录与账号](media/two-factor.webp)
 
 
 ---

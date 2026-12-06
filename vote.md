@@ -87,17 +87,17 @@
 
 ## 界面对照
 
-![投票表决 · vote-list](media/vote-list.webp)
+![投票表决](media/vote-list.webp)
 
-![投票表决 · vote-create](media/vote-create.webp)
+![投票表决](media/vote-create.webp)
 
-![投票表决 · vote-answer](media/vote-answer.webp)
+![投票表决](media/vote-answer.webp)
 
-![投票表决 · vote-ballot](media/vote-ballot.webp)
+![投票表决](media/vote-ballot.webp)
 
-![投票表决 · vote-result](media/vote-result.webp)
+![投票表决](media/vote-result.webp)
 
-![投票表决 · vote-report](media/vote-report.webp)
+![投票表决](media/vote-report.webp)
 
 
 ---

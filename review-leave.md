@@ -87,13 +87,13 @@
 
 ## 界面对照
 
-![请假申请办理 · review-leave](media/review-leave.webp)
+![请假申请办理](media/review-leave.webp)
 
-![请假申请办理 · leave-proxy](media/leave-proxy.webp)
+![请假申请办理](media/leave-proxy.webp)
 
-![请假申请办理 · leave-approve](media/leave-approve.webp)
+![请假申请办理](media/leave-approve.webp)
 
-![请假申请办理 · leave-members](media/leave-members.webp)
+![请假申请办理](media/leave-members.webp)
 
 
 ---

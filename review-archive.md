@@ -66,7 +66,7 @@
 
 ## 界面对照
 
-![档案查看申请办理 · review-archive](media/review-archive.webp)
+![档案查看申请办理](media/review-archive.webp)
 
 
 ---

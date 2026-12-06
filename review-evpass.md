@@ -68,7 +68,7 @@
 
 ## 界面对照
 
-![电动车通行证办理 · review-evpass](media/review-evpass.webp)
+![电动车通行证办理](media/review-evpass.webp)
 
 
 ---

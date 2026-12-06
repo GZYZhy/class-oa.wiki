@@ -12,7 +12,7 @@
 
 ## 界面对照
 
-![分类统计 · statistics](media/statistics.webp)
+![分类统计](media/statistics.webp)
 
 
 ---

@@ -66,7 +66,7 @@
 
 ## 界面对照
 
-![信息修改申请办理 · review-change](media/review-change.webp)
+![信息修改申请办理](media/review-change.webp)
 
 
 ---

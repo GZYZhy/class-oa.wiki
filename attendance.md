@@ -73,15 +73,15 @@
 
 ## 界面对照
 
-![点名、签到与考勤 · attendance](media/attendance.webp)
+![点名、签到与考勤](media/attendance.webp)
 
-![点名、签到与考勤 · rollcall](media/rollcall.webp)
+![点名、签到与考勤](media/rollcall.webp)
 
-![点名、签到与考勤 · checkin-create](media/checkin-create.webp)
+![点名、签到与考勤](media/checkin-create.webp)
 
-![点名、签到与考勤 · checkin-detail](media/checkin-detail.webp)
+![点名、签到与考勤](media/checkin-detail.webp)
 
-![点名、签到与考勤 · checkin-answer](media/checkin-answer.webp)
+![点名、签到与考勤](media/checkin-answer.webp)
 
 
 ---

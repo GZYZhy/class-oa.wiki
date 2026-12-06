@@ -14,7 +14,7 @@
 
 ## 界面对照
 
-![天气 · admin-weather](media/admin-weather.webp)
+![天气](media/admin-weather.webp)
 
 
 ---

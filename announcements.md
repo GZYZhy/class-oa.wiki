@@ -15,9 +15,9 @@
 
 ## 界面对照
 
-![文件公开 · announcements](media/announcements.webp)
+![文件公开](media/announcements.webp)
 
-![文件公开 · announcements-preview](media/announcements-preview.webp)
+![文件公开](media/announcements-preview.webp)
 
 
 ---

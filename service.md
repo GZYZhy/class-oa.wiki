@@ -7,7 +7,7 @@
 
 ## 界面对照
 
-![办事中心导览 · service-center](media/service-center.webp)
+![办事中心导览](media/service-center.webp)
 
 
 ---

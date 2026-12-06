@@ -73,7 +73,7 @@
 
 ## 界面对照
 
-![考勤情况 · my-attendance](media/my-attendance.webp)
+![考勤情况](media/my-attendance.webp)
 
 
 ---

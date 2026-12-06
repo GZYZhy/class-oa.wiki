@@ -60,7 +60,7 @@
 
 ## 界面对照
 
-![意见反馈：记录与办理进度 · feedback](media/feedback.webp)
+![意见反馈：记录与办理进度](media/feedback.webp)
 
 
 ---

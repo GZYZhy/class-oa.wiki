@@ -48,7 +48,7 @@
 
 ## 界面对照
 
-![我的消息 · inbox](media/inbox.webp)
+![我的消息](media/inbox.webp)
 
 
 ---

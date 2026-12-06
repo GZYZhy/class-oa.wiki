@@ -60,7 +60,7 @@
 
 ## 界面对照
 
-![意见反馈办理 · review-feedback](media/review-feedback.webp)
+![意见反馈办理](media/review-feedback.webp)
 
 
 ---

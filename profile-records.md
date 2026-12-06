@@ -55,7 +55,7 @@
 
 ## 界面对照
 
-![资料修改申请记录 · my-info-records](media/my-info-records.webp)
+![资料修改申请记录](media/my-info-records.webp)
 
 
 ---

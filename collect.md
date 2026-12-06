@@ -40,13 +40,13 @@
 
 ## 界面对照
 
-![材料收集 · collect-list](media/collect-list.webp)
+![材料收集](media/collect-list.webp)
 
-![材料收集 · collect-create](media/collect-create.webp)
+![材料收集](media/collect-create.webp)
 
-![材料收集 · collect-answer](media/collect-answer.webp)
+![材料收集](media/collect-answer.webp)
 
-![材料收集 · collect-results](media/collect-results.webp)
+![材料收集](media/collect-results.webp)
 
 
 ---

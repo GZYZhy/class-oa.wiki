@@ -6,7 +6,7 @@
 
 ## 界面对照
 
-![生日关怀 · admin-birthday](media/admin-birthday.webp)
+![生日关怀](media/admin-birthday.webp)
 
 
 ---

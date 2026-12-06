@@ -53,7 +53,7 @@
 
 ## 界面对照
 
-![签字查看申请办理 · review-signphoto](media/review-signphoto.webp)
+![签字查看申请办理](media/review-signphoto.webp)
 
 
 ---

@@ -18,17 +18,17 @@
 
 ## 界面对照
 
-![学生信息 · roster](media/roster.webp)
+![学生信息](media/roster.webp)
 
-![学生信息 · student-detail](media/student-detail.webp)
+![学生信息](media/student-detail.webp)
 
-![学生信息 · student-import](media/student-import.webp)
+![学生信息](media/student-import.webp)
 
-![学生信息 · photo-import](media/photo-import.webp)
+![学生信息](media/photo-import.webp)
 
-![学生信息 · student-export](media/student-export.webp)
+![学生信息](media/student-export.webp)
 
-![学生信息 · batch-sign](media/batch-sign.webp)
+![学生信息](media/batch-sign.webp)
 
 
 ---

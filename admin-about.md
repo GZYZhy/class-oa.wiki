@@ -8,7 +8,7 @@
 
 ## 界面对照
 
-![关于班级 · admin-about](media/admin-about.webp)
+![关于班级](media/admin-about.webp)
 
 
 ---

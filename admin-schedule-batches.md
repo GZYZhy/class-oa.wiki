@@ -8,7 +8,7 @@
 
 ## 界面对照
 
-![日程批次 · admin-schedule-batches](media/admin-schedule-batches.webp)
+![日程批次](media/admin-schedule-batches.webp)
 
 
 ---

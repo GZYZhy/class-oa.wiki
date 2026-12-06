@@ -7,7 +7,7 @@
 
 ## 界面对照
 
-![操作日志 · admin-logs](media/admin-logs.webp)
+![操作日志](media/admin-logs.webp)
 
 
 ---
