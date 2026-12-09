@@ -16,6 +16,14 @@ GET /api/attendance/full-attendance
 未结算的签到不参与。一个人只要在周期内被点到过，且每次状态都在
 「到 / 迟到（可选）/ 请假（可选）」范围内，就算全勤。
 
+**没勾「请假算全勤」时，这个周期内请过假的人一律不算全勤 —— 哪怕他一次都没被点到。**
+这是「全勤」这两个字的字面意思：请假本身就不是「全勤」的一部分，
+只是很多人愿意通融才做成可选项。两种漏算都在这里兜住：
+- 被点到过、每次都答「到」，但周期里另有一段已批准请假（正好赶在没点名的日子）；
+- 周期里压根没被点到过，却挂着一段已批准请假。
+第二种原本就不会出现在名单里（没有明细行），但口径上要说清，免得以后有人
+改成「按花名册遍历」时把它漏掉。
+
 ### 路径与查询参数
 
 | 名称 | 位置 | 必填 | 类型 | 说明 / 约束 |
@@ -285,6 +293,11 @@ GET /api/attendance/overview
 | `items[].absent` | integer | 否 | 默认：`0` |
 | `items[].status` | string | 否 | 默认：`""` |
 | `items[].start_at` | string (date-time) / null | 否 | — |
+| `items[].end_at` | string (date-time) / null | 否 | — |
+| `items[].grace_minutes` | integer | 否 | 默认：`0` |
+| `items[].late_minutes` | integer | 否 | 默认：`0` |
+| `items[].present_until` | string (date-time) / null | 否 | — |
+| `items[].close_at` | string (date-time) / null | 否 | — |
 | `items[].target_count` | integer | 否 | 默认：`0` |
 | `items[].signed_count` | integer | 否 | 默认：`0` |
 | `items[].link` | string | 否 | 默认：`""` |
@@ -458,6 +471,9 @@ POST /api/attendance/{record_id}/records
 一场点名在列表里始终只占一行，应到人数也不会因为补点翻倍。
 请求里没提到的人维持原状态（例如自动请假的人仍留在明细里）。
 
+`removed` 是点名时按「不涉及」挪出范围的人：他们要从本场明细里删掉，
+此后这一场就跟他们没关系了（不算应到、不算无应答）。
+
 ### 路径与查询参数
 
 | 名称 | 位置 | 必填 | 类型 | 说明 / 约束 |
@@ -472,10 +488,11 @@ POST /api/attendance/{record_id}/records
 
 | 字段路径 | 类型 | 必需 | 说明 / 约束 |
 | --- | --- | --- | --- |
-| `records` | AttendanceItemIn[] | 是 | 这一轮点到的人；最少项数：`1` |
+| `records` | AttendanceItemIn[] | 否 | 这一轮点到的人 |
 | `records[].student_no` | string | 是 | 学号；最长长度：`20` |
 | `records[].name` | string | 否 | 姓名；默认：`""`；最长长度：`50` |
 | `records[].status` | string | 是 | present/absent/leave；格式：`^(present&#124;absent&#124;leave)$` |
+| `removed` | string[] | 否 | 要从本场移除的学号 |
 
 ### 响应
 

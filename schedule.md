@@ -15,6 +15,10 @@
 关联事项的参与范围与日程分配范围不一致时会提示，可在保存后打开详情核对。
 批量分配、重复日程编辑会同步保留关联内容，删除日程仅删除日程记录及其引用。
 
+**全天日程可以跨天**：打开「全天」后填开始日期与结束日期，跨度就是日历上方那一行
+连着的一条。库里按天各存一条（这样每一天都能单独改、单独分配），页面再把相邻同标题
+的合回一条显示；改范围时缩小等于删掉那几天。
+
 <p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-create.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-create.webp" alt="新建、分配与关联内容 · 操作示例" width="520"></a><br><sub>新建、分配与关联内容 · 操作示例 · 点击查看大图</sub></p>
 
 <p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-detail.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/schedule-detail.webp" alt="新建、分配与关联内容 · 操作示例" width="520"></a><br><sub>新建、分配与关联内容 · 操作示例 · 点击查看大图</sub></p>

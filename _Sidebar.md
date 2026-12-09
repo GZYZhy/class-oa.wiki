@@ -80,6 +80,8 @@
 **部署与开发**
 
 - [部署与运维](deployment)
+- [版本记录](changelog)
+- [开源与开发规范](opensource)
 - [API 参考](api)
 - [文档维护与同步流程](README)
 
