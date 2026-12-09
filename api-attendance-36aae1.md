@@ -291,8 +291,15 @@ GET /api/attendance/overview
 | `items[].late` | integer | 否 | 迟到，实到 = present + late；默认：`0` |
 | `items[].leave` | integer | 否 | 默认：`0` |
 | `items[].absent` | integer | 否 | 默认：`0` |
+| `items[].mode` | string | 否 | 默认：`"fixed"` |
+| `items[].qr_interval` | integer | 否 | 默认：`30` |
 | `items[].status` | string | 否 | 默认：`""` |
 | `items[].start_at` | string (date-time) / null | 否 | — |
+| `items[].end_at` | string (date-time) / null | 否 | — |
+| `items[].grace_minutes` | integer | 否 | 默认：`0` |
+| `items[].late_minutes` | integer | 否 | 默认：`0` |
+| `items[].present_until` | string (date-time) / null | 否 | — |
+| `items[].close_at` | string (date-time) / null | 否 | — |
 | `items[].target_count` | integer | 否 | 默认：`0` |
 | `items[].signed_count` | integer | 否 | 默认：`0` |
 | `items[].link` | string | 否 | 默认：`""` |
