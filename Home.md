@@ -68,16 +68,22 @@
 ## 系统管理
 
 - [账号管理](admin-users)
-- [操作日志](admin-logs)
-- [文件访问日志](admin-file-access)
-- [IP 封禁](admin-bans)
 - [资料下载管理](admin-resources)
 - [生日关怀](admin-birthday)
 - [关于班级](admin-about)
 - [天气](admin-weather)
+
+## 安全审计
+
+- [操作日志](admin-logs)
+- [文件访问日志](admin-file-access)
+- [IP 封禁](admin-bans)
+
+## 运行维护
+
 - [日程批次](admin-schedule-batches)
 - [数据体检](admin-health)
-- [运维](admin-ops)
+- [全局配置](admin-ops)
 
 ## 部署与开发
 
