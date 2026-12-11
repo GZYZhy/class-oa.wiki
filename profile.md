@@ -4,7 +4,9 @@
 
 ## 查看个人资料与照片
 
-核对学号、姓名、班级、民族、宿舍、联系方式等字段。照片区域区分高考照片、实地采集照片和自备证件照；点击已有照片可放大、缩放和旋转，关闭后仍留在原页面。
+核对学号、姓名、班级、民族、宿舍、联系方式等字段，以及本人在校状态和班委职务（没有职务时显示「无」）。照片区域区分高考照片、实地采集照片和自备证件照；点击已有照片可放大、缩放和旋转，关闭后仍留在原页面。
+
+「备注」是班委内部记录，不在本页显示；需要查看请联系班委。
 
 <p align="center"><a href="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/profile.webp"><img src="https://raw.githubusercontent.com/wiki/GZYZhy/class-oa/media/profile.webp" alt="我的档案、照片与个人资料" width="520"></a><br><sub>我的档案、照片与个人资料 · 点击查看大图</sub></p>
 
