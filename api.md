@@ -1,6 +1,6 @@
 # API 参考
 
-> 根据当前代码自动生成 · 版本 4.7.3 · 368 个接口 · 33 个模块。
+> 根据当前代码自动生成 · 版本 4.8.0 · 370 个接口 · 34 个模块。
 
 接口按模块分页面，参数、请求体、嵌套响应字段及访问条件取自路由与 OpenAPI。运行 `python3 scripts/gen_api_docs.py` 可一次更新全部模块、帮助目录和搜索索引。不要手工修改生成页。
 
@@ -59,7 +59,7 @@ curl -H "Authorization: Bearer <令牌>" https://oa.example.com/api/inbox
 | [天气](api-weather-6055fe) | 3 |
 | [投票](api-polls-ad7aca) | 24 |
 | [投票收集](api-collections-2131de) | 23 |
-| [成绩](api-grades-89336a) | 12 |
+| [成绩](api-grades-89336a) | 13 |
 | [日程](api-schedules-1c16b9) | 27 |
 | [签字](api-sign-photos-d51826) | 9 |
 | [档案查看](api-archive-views-1d07a8) | 5 |
@@ -67,4 +67,5 @@ curl -H "Authorization: Bearer <令牌>" https://oa.example.com/api/inbox
 | [二次验证](api-auth-71a266) | 9 |
 | [扫描件](api-scan-535d87) | 3 |
 | [系统管理](api-admin-04ca1c) | 43 |
+| [办件记录导出](api-docket-exports-d453d7) | 1 |
 | [健康检查](api-health-fa5cbe) | 1 |

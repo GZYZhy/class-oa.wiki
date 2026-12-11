@@ -57,6 +57,7 @@
 - [档案查看申请办理](review-archive)
 - [导出申请办理](review-export)
 - [意见反馈办理](review-feedback)
+- [办件记录与附件导出](review-record-export)
 
 ## 班级管理
 
@@ -127,5 +128,6 @@
 - [二次验证](api-auth-71a266)
 - [扫描件](api-scan-535d87)
 - [系统管理](api-admin-04ca1c)
+- [办件记录导出](api-docket-exports-d453d7)
 - [健康检查](api-health-fa5cbe)
 
