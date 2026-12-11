@@ -1,6 +1,6 @@
 # API · 日程
 
-[返回 API 总览](api) · 26 个接口。访问条件来自依赖声明，额外数据范围和状态限制见接口说明。
+[返回 API 总览](api) · 27 个接口。访问条件来自依赖声明，额外数据范围和状态限制见接口说明。
 
 ## List Schedules
 
@@ -49,6 +49,11 @@ GET /api/schedules
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -94,6 +99,24 @@ POST /api/schedules
 | `target_all` | boolean | 否 | 是否目标为全部学生（班委用）；默认：`false` |
 | `target_student_ids` | integer[] | 否 | 目标学生 ID 列表（班委用，target_all=false 时生效） |
 | `share_from` | integer / null | 否 | 沿用这条日程当初的目标学生（班委用） |
+| `with_checkin` | boolean | 否 | 同时创建配套签到；默认：`false` |
+| `checkin` | ScheduleCheckinDefaults / null | 否 | 配套签到的覆盖项，不传用默认值 |
+| `checkin.mode` | string | 否 | fixed 固定链接；rolling 现场滚动码；可选：`fixed`、`rolling`；默认：`"fixed"` |
+| `checkin.qr_interval` | integer | 否 | 滚动码刷新间隔（秒）；可选：`20`、`30`、`45`；默认：`30` |
+| `checkin.title` | string | 否 | 签到标题，空则用日程标题；默认：`""`；最长长度：`100` |
+| `checkin.remark` | string | 否 | 备注；默认：`""`；最长长度：`500` |
+| `checkin.start_at` | string (date-time) / null | 否 | 开始时间，空则取日程前 10 分钟 |
+| `checkin.end_at` | string (date-time) / null | 否 | 截止时间，空则取日程时刻 |
+| `checkin.grace_minutes` | integer | 否 | 默认：`5`；最小值：`0.0`；最大值：`1440.0` |
+| `checkin.late_minutes` | integer | 否 | 默认：`5`；最小值：`0.0`；最大值：`1440.0` |
+| `checkin.notify_on_start` | boolean | 否 | 默认：`true` |
+| `checkin.require_photo` | boolean | 否 | 默认：`false` |
+| `checkin.camera_only` | boolean | 否 | 默认：`true` |
+| `checkin.location` | ScheduleCheckinLocation / null | 否 | — |
+| `checkin.location.lat` | number | 是 | 最小值：`-90.0`；最大值：`90.0` |
+| `checkin.location.lng` | number | 是 | 最小值：`-180.0`；最大值：`180.0` |
+| `checkin.location.radius_m` | integer | 否 | 默认：`500`；最小值：`100.0`；最大值：`10000.0` |
+| `checkin.location.name` | string | 否 | 默认：`""`；最长长度：`200` |
 
 ### 响应
 
@@ -125,6 +148,11 @@ POST /api/schedules
 | `source_batch_id` | integer / null | 否 | — |
 | `share_count` | integer | 否 | 默认：`1` |
 | `instance_date` | string (date) | 是 | — |
+| `checkin` | ScheduleCheckinResult / null | 否 | — |
+| `checkin.id` | integer | 否 | 默认：`0` |
+| `checkin.code` | string | 否 | 默认：`""` |
+| `checkin.link` | string | 否 | 默认：`""` |
+| `checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -179,6 +207,11 @@ GET /api/schedules/search
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -230,6 +263,11 @@ GET /api/schedules/view/{student_id}
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -280,6 +318,11 @@ GET /api/schedules/view/{student_id}/search
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -537,6 +580,11 @@ GET /api/schedules/external
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -584,6 +632,24 @@ POST /api/schedules/external
 | `target_all` | boolean | 否 | 是否目标为全部学生（班委用）；默认：`false` |
 | `target_student_ids` | integer[] | 否 | 目标学生 ID 列表（班委用，target_all=false 时生效） |
 | `share_from` | integer / null | 否 | 沿用这条日程当初的目标学生（班委用） |
+| `with_checkin` | boolean | 否 | 同时创建配套签到；默认：`false` |
+| `checkin` | ScheduleCheckinDefaults / null | 否 | 配套签到的覆盖项，不传用默认值 |
+| `checkin.mode` | string | 否 | fixed 固定链接；rolling 现场滚动码；可选：`fixed`、`rolling`；默认：`"fixed"` |
+| `checkin.qr_interval` | integer | 否 | 滚动码刷新间隔（秒）；可选：`20`、`30`、`45`；默认：`30` |
+| `checkin.title` | string | 否 | 签到标题，空则用日程标题；默认：`""`；最长长度：`100` |
+| `checkin.remark` | string | 否 | 备注；默认：`""`；最长长度：`500` |
+| `checkin.start_at` | string (date-time) / null | 否 | 开始时间，空则取日程前 10 分钟 |
+| `checkin.end_at` | string (date-time) / null | 否 | 截止时间，空则取日程时刻 |
+| `checkin.grace_minutes` | integer | 否 | 默认：`5`；最小值：`0.0`；最大值：`1440.0` |
+| `checkin.late_minutes` | integer | 否 | 默认：`5`；最小值：`0.0`；最大值：`1440.0` |
+| `checkin.notify_on_start` | boolean | 否 | 默认：`true` |
+| `checkin.require_photo` | boolean | 否 | 默认：`false` |
+| `checkin.camera_only` | boolean | 否 | 默认：`true` |
+| `checkin.location` | ScheduleCheckinLocation / null | 否 | — |
+| `checkin.location.lat` | number | 是 | 最小值：`-90.0`；最大值：`90.0` |
+| `checkin.location.lng` | number | 是 | 最小值：`-180.0`；最大值：`180.0` |
+| `checkin.location.radius_m` | integer | 否 | 默认：`500`；最小值：`100.0`；最大值：`10000.0` |
+| `checkin.location.name` | string | 否 | 默认：`""`；最长长度：`200` |
 
 ### 响应
 
@@ -615,6 +681,11 @@ POST /api/schedules/external
 | `source_batch_id` | integer / null | 否 | — |
 | `share_count` | integer | 否 | 默认：`1` |
 | `instance_date` | string (date) | 是 | — |
+| `checkin` | ScheduleCheckinResult / null | 否 | — |
+| `checkin.id` | integer | 否 | 默认：`0` |
+| `checkin.code` | string | 否 | 默认：`""` |
+| `checkin.link` | string | 否 | 默认：`""` |
+| `checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -664,6 +735,11 @@ GET /api/schedules/external/search
 | `[].source_batch_id` | integer / null | 否 | — |
 | `[].share_count` | integer | 否 | 默认：`1` |
 | `[].instance_date` | string (date) | 是 | — |
+| `[].checkin` | ScheduleCheckinResult / null | 否 | — |
+| `[].checkin.id` | integer | 否 | 默认：`0` |
+| `[].checkin.code` | string | 否 | 默认：`""` |
+| `[].checkin.link` | string | 否 | 默认：`""` |
+| `[].checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -741,6 +817,11 @@ GET /api/schedules/item/{schedule_id}
 | `source_batch_id` | integer / null | 否 | — |
 | `share_count` | integer | 否 | 默认：`1` |
 | `instance_date` | string (date) | 是 | — |
+| `checkin` | ScheduleCheckinResult / null | 否 | — |
+| `checkin.id` | integer | 否 | 默认：`0` |
+| `checkin.code` | string | 否 | 默认：`""` |
+| `checkin.link` | string | 否 | 默认：`""` |
+| `checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -829,6 +910,11 @@ share 为真时，同一条原始日程在其他学生表里的副本一起改�
 | `source_batch_id` | integer / null | 否 | — |
 | `share_count` | integer | 否 | 默认：`1` |
 | `instance_date` | string (date) | 是 | — |
+| `checkin` | ScheduleCheckinResult / null | 否 | — |
+| `checkin.id` | integer | 否 | 默认：`0` |
+| `checkin.code` | string | 否 | 默认：`""` |
+| `checkin.link` | string | 否 | 默认：`""` |
+| `checkin.error` | string | 否 | 默认：`""` |
 
 [通用认证与错误处理](api)
 
@@ -845,6 +931,8 @@ DELETE /api/schedules/item/{schedule_id}
 删除日程
 
 share 为真时，同一条原始日程在其他学生表里的副本一起删。
+delete_attendance 为真时，把这场挂着的签到与考勤一并删掉；为假则只解开关联，
+那些签到与考勤照旧存在、链接照旧能用。
 
 ### 路径与查询参数
 
@@ -854,6 +942,39 @@ share 为真时，同一条原始日程在其他学生表里的副本一起删�
 | `scope` | query | 否 | string | 删除范围：single/forward/all；默认：`"all"` |
 | `instance_date` | query | 是 | string (date) | 实例日期 |
 | `share` | query | 否 | boolean | 是否一并从其他学生的表里删掉（仅限分配者）；默认：`false` |
+| `delete_attendance` | query | 否 | boolean | 是否连带删除这场日程关联的签到与考勤；默认：`false` |
+
+### 响应
+
+**200 · 成功**
+
+媒体类型：`application/json`；模型：`未声明`。
+
+此响应未声明字段模型，请结合接口说明与实际响应使用；不能据此认定为空响应。
+
+[通用认证与错误处理](api)
+
+---
+
+## 这条日程关联的签到与考勤
+
+```http
+GET /api/schedules/item/{schedule_id}/attendance-links
+```
+
+**访问条件：** 需登录；需绑定学生档案
+
+删除日程前先问一声：这场还挂着哪些签到和考勤
+
+只给操作人自己的那条日程算，别人的表与他无关。
+
+### 路径与查询参数
+
+| 名称 | 位置 | 必填 | 类型 | 说明 / 约束 |
+| --- | --- | --- | --- | --- |
+| `schedule_id` | path | 是 | integer | — |
+| `scope` | query | 否 | string | 删除范围：single/forward/all；默认：`"all"` |
+| `instance_date` | query | 是 | string (date) | 实例日期 |
 
 ### 响应
 
