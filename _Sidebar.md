@@ -33,6 +33,7 @@
 - [投票表决](vote)
 - [材料收集](collect)
 - [文件公开](announcements)
+- [班级云盘](work-archive)
 
 **办事中心**
 
@@ -134,5 +135,6 @@
 - [系统管理](api-admin-04ca1c)
 - [办件记录导出](api-docket-exports-d453d7)
 - [电子名单](api-checklists-9acb2f)
+- [班级云盘](api-work-archive-22c267)
 - [健康检查](api-health-fa5cbe)
 
