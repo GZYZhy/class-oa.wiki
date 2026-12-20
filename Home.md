@@ -67,6 +67,7 @@
 
 - [学生信息](students)
 - [分类统计](statistics)
+- [电子名单](checklists)
 - [点名、签到与考勤](attendance)
 - [成绩管理](grades)
 
@@ -134,5 +135,6 @@
 - [扫描件](api-scan-535d87)
 - [系统管理](api-admin-04ca1c)
 - [办件记录导出](api-docket-exports-d453d7)
+- [电子名单](api-checklists-9acb2f)
 - [健康检查](api-health-fa5cbe)
 
